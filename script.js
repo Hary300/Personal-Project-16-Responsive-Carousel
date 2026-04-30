@@ -3,7 +3,7 @@ const track = document.querySelector('.track');
 const outerWrapper = document.querySelector('.outer-wrapper');
 const cards = document.querySelectorAll('.testimonial-card');
 
-let indexActive = 0;
+let indexActive = 1;
 
 dotButtons[indexActive].dataset.active = 'true';
 renderCarousel();
